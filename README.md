@@ -1,4 +1,4 @@
-# # 📚 Goodreads Books Clustering using Machine Learning
+## 📚 Goodreads Books Clustering using Machine Learning
 
 An Unsupervised Machine Learning project that groups similar books from the Goodreads dataset using text mining and clustering techniques. The project analyzes book descriptions, genres, ratings, and other features to discover hidden patterns without using predefined labels.
 
